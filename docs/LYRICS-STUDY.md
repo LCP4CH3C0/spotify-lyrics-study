@@ -1,8 +1,8 @@
-# Lyrics Study (prototype)
+# Lyrics Study
 
 A Spicetify extension of the same family as [Lyrics Color](https://github.com/LCP4CH3C0/spotify-lyrics-color), and separate from it. It turns Spotify's own lyrics view into a study aid for people learning the language of a song.
 
-**Status: prototype.** It exists to find out whether the idea works inside Spotify. It has no installer or release yet, and it may change or be dropped.
+**Status: beta.** It works; it is new, and the details may still change. To install it, see the [README](../README.md#install-on-windows).
 
 ## What it does
 
@@ -55,12 +55,12 @@ The endpoint (`translate.googleapis.com/translate_a/single?client=gtx`) is unoff
 - **Clicks that are left alone.** The first word of a line, the empty part of a line, and lyrics without timing all go to Spotify's own handler, which seeks to the start of the line as always. So do clicks with Ctrl, Shift or Alt held.
 - **Spotify's own translations win.** For some songs Spotify has a translation from its lyrics provider and shows it under the line. Where that is on, this extension adds nothing under that line.
 
-## Trying it (Windows)
+## Working on it (Windows)
 
-1. Double-click `scripts\dev-apply.cmd`. It copies the extension into Spicetify, enables it and applies. Spotify restarts.
+1. Double-click `scripts\dev-apply.cmd`. It copies `extension/lyricsStudy.js` from this folder into Spicetify, enables it and applies. Spotify restarts.
 2. Play a song with time-synced lyrics in a language other than the one Spotify is set to, and open the lyrics.
 
-Run the same file again after changing `extension/lyricsStudy.js`. Running it with the argument `remove` takes the prototype out.
+Run the same file again after each change to `extension/lyricsStudy.js`. Running it with the argument `remove` takes the extension out. `node tests/lyrics-study.test.js` checks the logic without Spotify; `tests/live/run-live.ps1` drives the real Spotify (see the [testing notes of Lyrics Color](https://github.com/LCP4CH3C0/spotify-lyrics-color/blob/main/docs/TESTING.md#level-3-live-automated-tests-windows)).
 
 ## Checklist
 
@@ -101,7 +101,7 @@ Looked up in December 2026, from store listings and announcements, not by trying
 
 - **Spotify itself** shows translations under the lines, for the songs where its lyrics provider has one, and nowhere else. It has no word translation, no jump to a word and no side by side view.
 - **Browser extensions for the web player** already do much of this: translated lines, two-language lyrics and a dictionary on hover.
-- **For the desktop app**, through Spicetify, the search found nothing equivalent. That, and jumping to a word, is what this prototype adds.
+- **For the desktop app**, through Spicetify, the search found nothing equivalent. That, and jumping to a word, is what this extension adds.
 
 ## Not built yet
 
