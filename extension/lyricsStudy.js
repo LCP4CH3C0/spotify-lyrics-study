@@ -719,6 +719,14 @@ ${LINE_TEXT}[${SIDE_ATTR}]::after {
   // the page; an element can be reused for another line, so every pass sets the
   // attribute again from the text the element has now.
   function sync() {
+    // The box of a hovered word goes when the word is no longer what is under that
+    // point: the line was redrawn or scrolled away, or something opened over the
+    // lyrics (a panel, another extension's screen) without the pointer moving.
+    if (hovered) {
+      const box = hovered.box;
+      const top = document.elementFromPoint(box.left + box.width / 2, box.top + box.height / 2);
+      if (!hovered.line.isConnected || !top || !hovered.line.contains(top)) hideTip();
+    }
     const nodes = lineTexts();
     watch(nodes);
     if (settings.enabled && settings.wordSeek && nodes.length) loadOnsets();

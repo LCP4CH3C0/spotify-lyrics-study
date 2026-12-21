@@ -78,6 +78,18 @@ export default {
             check('Hover on a word shows its translation', tip.includes('→'), tip.slice(0, 120));
             await t.shot('lyrics-study-hover');
 
+            // Something opens over the lyrics while the pointer rests (here a Spicetify
+            // popup, as the panels of the extensions are): the box must go.
+            const covered = await js(async () => {
+                Spicetify.PopupModal.display({ title: 'Lyrics Study test', content: 'Covering the lyrics.' });
+                await new Promise((r) => setTimeout(r, 1200));
+                const box = [...document.body.children].find((d) => d.tagName === 'DIV' && d.style.position === 'fixed' && d.style.zIndex === '9999');
+                const shown = !!box && box.style.display === 'block';
+                window.__live.closeModal();
+                return shown;
+            });
+            check('The word box goes when something covers the lyrics', !covered);
+
             const now = (await findTarget()) || target;
             await t.click(now.x, now.y);
             await wait(1200);
