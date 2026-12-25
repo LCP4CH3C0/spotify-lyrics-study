@@ -4,6 +4,16 @@ All notable changes to this project are listed here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0] - 2026-12-25
+
+### Added
+
+- With two or more extensions of the family installed, one more Start menu entry, "Uninstall all Spotify lyrics extensions", removes them all at once (on macOS and Linux, `spotify-lyrics-uninstall-all.sh` in the Spicetify config folder). It goes away when only one is left.
+
+### Changed
+
+- The log of the repair task says whether the extensions really are in Spotify after a repair, and a repair that leaves them out is logged as failed.
+
 ## [0.1.0] - 2026-12-21
 
 First public version, as a beta.

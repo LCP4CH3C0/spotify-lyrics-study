@@ -42,7 +42,7 @@ The installer is the one [Lyrics Color](https://github.com/LCP4CH3C0/spotify-lyr
 
 ## Uninstall
 
-Open the Start menu and choose **"Uninstall Lyrics Study"**, or double-click `uninstall-spotify-lyrics-study.cmd` from a clone. On macOS and Linux, run `lyrics-study-uninstall.sh` from the Spicetify config folder. The other extensions of the family, if you have them, keep working. Your settings stay inside Spotify, under `lyrics-study:settings`; "Restore defaults" in the panel erases them.
+Open the Start menu and choose **"Uninstall Lyrics Study"**, or double-click `uninstall-spotify-lyrics-study.cmd` from a clone. On macOS and Linux, run `lyrics-study-uninstall.sh` from the Spicetify config folder. The other extensions of the family, if you have them, keep working. **"Uninstall all Spotify lyrics extensions"**, there when you have two or more, removes them all at once. Your settings stay inside Spotify, under `lyrics-study:settings`; "Restore defaults" in the panel erases them.
 
 ## How it works, and its limits
 
@@ -77,6 +77,6 @@ Estude um idioma com as músicas que você ouve. Uma extensão de código aberto
 
 O Spotify reinicia com um botão de duas letras na barra de baixo. Toque uma música com letra sincronizada, abra a letra e as traduções aparecem. O botão abre o painel, onde você escolhe o idioma das traduções (por padrão, o idioma em que o Spotify está).
 
-**Desinstalar:** menu Iniciar > **"Uninstall Lyrics Study"**.
+**Desinstalar:** menu Iniciar > **"Uninstall Lyrics Study"**. Se tiver mais de uma extensão da família, **"Uninstall all Spotify lyrics extensions"** tira todas de uma vez.
 
 **Limites:** a tradução automática de letras é aproximada, serve para entender, não para citar. Uma palavra sozinha é traduzida sem a frase, então às vezes vem com o sentido errado; a tradução da linha, na mesma caixa, é a que vale. Funciona no Windows; no macOS e no Linux ainda não foi testada de verdade. O restante da documentação está em inglês.

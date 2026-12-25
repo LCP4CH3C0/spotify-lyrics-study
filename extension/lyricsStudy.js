@@ -344,7 +344,7 @@
   }
 
   // Shown at the bottom of the panel.
-  const VERSION = '0.1.0';
+  const VERSION = '0.2.0';
 
   const STORAGE_KEY = 'lyrics-study:settings';
   const STYLE_ID = 'lyrics-study-style';
