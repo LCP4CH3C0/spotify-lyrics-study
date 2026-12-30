@@ -6,8 +6,6 @@ Study a language with the songs you listen to. A small open-source extension for
 - **the translation of the word under the pointer**, with other meanings and the translation of the whole line;
 - **a click on a word jumps to it** in the song, to hear it again.
 
-[Leia em português](#em-português)
-
 **Status: beta.** It works, but it is new: please [report](https://github.com/LCP4CH3C0/spotify-lyrics-study/issues) what goes wrong.
 
 > **It uses the network.** While it is on and the lyrics are open, the lyrics lines on screen and each word you rest the pointer on are sent to Google Translate. Nothing else: no account data, no track identifiers, no listening history. It can be switched off in its panel. [Details](docs/LYRICS-STUDY.md#it-uses-the-network)
@@ -55,28 +53,3 @@ This project is not affiliated with or endorsed by Spotify or Google. It relies 
 ## License
 
 MIT. See [LICENSE](LICENSE).
-
-## Em português
-
-Estude um idioma com as músicas que você ouve. Uma extensão de código aberto para o Spotify no computador que transforma a tela de letras do próprio Spotify em material de estudo:
-
-- **a tradução de cada linha**, embaixo dela ou lado a lado;
-- **a tradução da palavra sob o mouse**, com outros significados e a tradução da linha inteira;
-- **um clique na palavra pula até ela** na música, para ouvir de novo.
-
-**Situação: beta.** Funciona, mas é nova: se algo der errado, [conte aqui](https://github.com/LCP4CH3C0/spotify-lyrics-study/issues) (pode ser em português).
-
-> **Ela usa a internet.** Enquanto está ligada e a letra está aberta, as linhas da letra na tela e cada palavra em que você para o mouse vão para o Google Tradutor. Só isso: nada da sua conta, nem qual música, nem seu histórico. Dá para desligar no painel dela.
-
-**Instalar no Windows:**
-
-1. Instale o Spotify de [spotify.com/download](https://www.spotify.com/download) (recomendado) ou da Microsoft Store. Abra e entre na sua conta pelo menos uma vez.
-2. Baixe o [`install-spotify-lyrics-study.cmd`](https://github.com/LCP4CH3C0/spotify-lyrics-study/releases/latest/download/install-spotify-lyrics-study.cmd). Se o navegador perguntar, escolha manter o arquivo.
-3. Desbloqueie: botão direito no arquivo > **Propriedades** > marque **Desbloquear**, embaixo na aba Geral > **OK**. O Windows não roda scripts baixados da internet sem isso.
-4. Dê dois cliques no `install-spotify-lyrics-study.cmd`.
-
-O Spotify reinicia com um botão de duas letras na barra de baixo. Toque uma música com letra sincronizada, abra a letra e as traduções aparecem. O botão abre o painel, onde você escolhe o idioma das traduções (por padrão, o idioma em que o Spotify está).
-
-**Desinstalar:** menu Iniciar > **"Uninstall Lyrics Study"**. Se tiver mais de uma extensão da família, **"Uninstall all Spotify lyrics extensions"** tira todas de uma vez.
-
-**Limites:** a tradução automática de letras é aproximada, serve para entender, não para citar. Uma palavra sozinha é traduzida sem a frase, então às vezes vem com o sentido errado; a tradução da linha, na mesma caixa, é a que vale. Funciona no Windows; no macOS e no Linux ainda não foi testada de verdade. O restante da documentação está em inglês.
